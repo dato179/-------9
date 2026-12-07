@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!-- HTML5 დოკუმენტის ტიპი -->
+
+<html lang="ka">
+<!-- ვებგვერდის ენა არის ქართული -->
+
+<head>
+    <!-- ქართული სიმბოლოების სწორად გამოსახვა -->
+    <meta charset="UTF-8">
+
+    <!-- ვებგვერდის სხვადასხვა ეკრანზე მორგება -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- გარე CSS ფაილის დაკავშირება -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ვებგვერდის სათაური -->
+    <title>რეგისტრაცია | PROJECT 9</title>
+</head>
+
+<body>
+
+    <!-- ვებგვერდის ზედა ნაწილი -->
+    <header>
+
+        <!-- საიტის ლოგო -->
+        <h1>LOGO</h1>
+
+        <!-- ნავიგაციის მენიუ -->
+        <nav>
+            <ul>
+                <li><a href="index.html">მთავარი</a></li>
+                <li><a href="index.html">მენიუ</a></li>
+                <li><a href="index.html">ჩვენ შესახებ</a></li>
+                <li><a href="index.html">კონტაქტი</a></li>
+            </ul>
+        </nav>
+
+        <!-- შესვლის გვერდზე გადასასვლელი ბმული -->
+        <a href="index.html" class="sign-in">შესვლა</a>
+
+    </header>
+
+    <!-- ვებგვერდის ძირითადი ნაწილი -->
+    <main>
+
+        <!-- რეგისტრაციის ფორმა POST მეთოდით -->
+        <form class="auth-form" method="post">
+
+            <!-- ფორმის სათაური -->
+            <h2>რეგისტრაცია</h2>
+
+            <!-- სახელის შესაყვანი ველი -->
+            <label for="firstName">სახელი</label>
+            <input id="firstName" name="firstName" type="text" placeholder="შეიყვანე სახელი" autocomplete="given-name" required>
+
+            <!-- გვარის შესაყვანი ველი -->
+            <label for="lastName">გვარი</label>
+            <input id="lastName" name="lastName" type="text" placeholder="შეიყვანე გვარი" autocomplete="family-name" required>
+
+            <!-- ელექტრონული ფოსტის შესაყვანი ველი -->
+            <label for="signupEmail">ელფოსტა</label>
+            <input id="signupEmail" name="email" type="email" placeholder="მაგ. username@mail.com" autocomplete="email" required>
+
+            <!-- ტელეფონის ნომრის შესაყვანი ველი -->
+            <label for="phone">ტელეფონი</label>
+            <input id="phone" name="phone" type="tel" placeholder="მაგ. 555 12 34 56" autocomplete="tel" required>
+
+            <!-- დაბადების თარიღის ასარჩევი ველი -->
+            <label for="birthDate">დაბადების თარიღი</label>
+            <input id="birthDate" name="birthDate" type="date" autocomplete="bday" required>
+
+            <!-- სქესის არჩევის ველების დაჯგუფება -->
+            <fieldset>
+
+                <!-- ჯგუფის სათაური -->
+                <legend>სქესი</legend>
+
+                <!-- Radio ღილაკები მხოლოდ ერთი ვარიანტის ასარჩევად -->
+                <div class="radio-row">
+
+                    <input id="genderFemale" name="gender" type="radio" value="female" required>
+                    <label for="genderFemale">ქალი</label>
+
+                    <input id="genderMale" name="gender" type="radio" value="male">
+                    <label for="genderMale">კაცი</label>
+
+                    <input id="genderOther" name="gender" type="radio" value="other">
+                    <label for="genderOther">სხვა</label>
+
+                </div>
+            </fieldset>
+
+            <!-- ქალაქის ასარჩევი ჩამოსაშლელი მენიუ -->
+            <label for="city">ქალაქი</label>
+
+            <select id="city" name="city" required>
+
+                <!-- საწყისი ვარიანტი, რომლის არჩევაც შეუძლებელია -->
+                <option value="" selected disabled>აირჩიე ქალაქი</option>
+
+                <!-- ქალაქების ჩამონათვალი -->
+                <option value="tbilisi">თბილისი</option>
+                <option value="batumi">ბათუმი</option>
+                <option value="kutaisi">ქუთაისი</option>
+                <option value="rustavi">რუსთავი</option>
+                <option value="other">სხვა</option>
+
+            </select>
+
+            <!-- პაროლის შესაყვანი ველი, მინიმუმ 8 სიმბოლო -->
+            <label for="signupPassword">პაროლი</label>
+            <input id="signupPassword" name="password" type="password" placeholder="მინიმუმ 8 სიმბოლო" autocomplete="new-password" minlength="8" required>
+
+            <!-- პაროლის განმეორებით შესაყვანი ველი -->
+            <label for="confirmPassword">გაიმეორე პაროლი</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" placeholder="გაიმეორე პაროლი" autocomplete="new-password" minlength="8" required>
+
+            <!-- წესებზე თანხმობის მოსანიშნი ველი -->
+            <div class="checkbox-row">
+
+                <input id="agreeToTerms" name="agreeToTerms" type="checkbox" required>
+                <label for="agreeToTerms">ვეთანხმები წესებს</label>
+
+            </div>
+
+            <!-- ფორმის გასაგზავნი ღილაკი -->
+            <button type="submit">რეგისტრაცია</button>
+
+            <!-- არსებული ანგარიშით შესვლის ბმული -->
+            <p>უკვე გაქვს ანგარიში? <a href="index.html">შესვლა</a></p>
+
+        </form>
+
+    </main>
+
+</body>
+</html>

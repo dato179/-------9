@@ -1,0 +1,176 @@
+
+
+
+/* ყველა ელემენტის საწყისი დაშორებების განულება */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ვებგვერდის ძირითადი სტილი */
+body {
+    min-height: 100vh;
+
+    /* ფონის სურათი და გამუქების ეფექტი */
+    background:
+        linear-gradient(rgba(12, 20, 45, 0.42), rgba(12, 20, 45, 0.42)),
+        url("https://images.unsplash.com/photo-1590790605792-f4683a8261b8?auto=format&fit=crop&w=1920&q=85") center / cover fixed;
+
+    /* ტექსტის ფერი და შრიფტი */
+    color: #202638;
+    font-family: Arial, sans-serif;
+}
+
+/* ვებგვერდის ზედა ნაწილის სტილი */
+header {
+    min-height: 76px;
+    padding: 16px 8%;
+
+    /* ელემენტების ჰორიზონტალურად განლაგება */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+
+    /* თეთრი ფონი და ჩრდილი */
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(32, 38, 56, 0.08);
+}
+
+/* ლოგოს ტექსტის ზომა */
+header h1 {
+    font-size: 24px;
+}
+
+/* ნავიგაციის მენიუს განლაგება */
+nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+/* ბმულების ფერი და ხაზის მოშორება */
+a {
+    color: #4357c5;
+    text-decoration: none;
+}
+
+/* მაუსის ბმულზე გადატარებისას ხაზის გამოჩენა */
+a:hover {
+    text-decoration: underline;
+}
+
+/* ძირითადი ნაწილის შიდა დაშორება */
+main {
+    padding: 48px 20px;
+}
+
+/* რეგისტრაციისა და ავტორიზაციის ფორმის დიზაინი */
+.auth-form {
+
+    /* ფორმის სიგანე და ცენტრში განთავსება */
+    width: min(100%, 440px);
+    margin: 0 auto;
+    padding: 32px;
+
+    /* ელემენტების ვერტიკალურად განლაგება */
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    /* ფორმის ფონი, მომრგვალებული კუთხეები და ჩრდილი */
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(32, 38, 56, 0.1);
+}
+
+/* ფორმის სათაურის ცენტრში განთავსება */
+.auth-form h2 {
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+/* შესაყვანი ველებისა და ჩამოსაშლელი მენიუს დიზაინი */
+/* Checkbox და Radio ღილაკების გამოკლებით */
+.auth-form input:not([type="checkbox"]):not([type="radio"]),
+.auth-form select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #d5d9e2;
+    border-radius: 6px;
+    background: #fff;
+    font: inherit;
+}
+
+/* ველის გააქტიურებისას ლურჯი კონტურის გამოჩენა */
+.auth-form input:focus,
+.auth-form select:focus {
+    outline: 2px solid #4357c5;
+    outline-offset: 1px;
+}
+
+/* დაჯგუფებული ველების ჩარჩოს დიზაინი */
+.auth-form fieldset {
+    padding: 12px;
+    border: 1px solid #d5d9e2;
+    border-radius: 6px;
+}
+
+/* Radio და Checkbox ელემენტების ჰორიზონტალურად განლაგება */
+.radio-row,
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* შესვლისა და რეგისტრაციის ღილაკების დიზაინი */
+.auth-form button {
+    margin-top: 8px;
+    padding: 12px;
+    border: 0;
+    border-radius: 6px;
+    background: #4357c5;
+    color: #fff;
+    font: inherit;
+
+    /* მაუსის კურსორის შეცვლა */
+    cursor: pointer;
+
+    /* ფონის ფერის плавად ცვლილება */
+    transition: background-color 0.2s ease;
+}
+
+/* მაუსის ღილაკზე გადატარებისას ფონის გამუქება */
+.auth-form button:hover {
+    background: #3345a8;
+}
+
+/* ფორმის ქვედა ტექსტის ცენტრში განთავსება */
+.auth-form p {
+    margin-top: 8px;
+    text-align: center;
+}
+
+/* Responsive დიზაინი 640px და უფრო პატარა ეკრანებისთვის */
+@media (max-width: 640px) {
+
+    /* ზედა ნაწილის ელემენტების ახალ ხაზზე გადატანა */
+    header {
+        flex-wrap: wrap;
+    }
+
+    /* ნავიგაციის მენიუს ქვემოთ განთავსება */
+    nav {
+        order: 1;
+        width: 100%;
+    }
+
+    /* მენიუს ელემენტების პატარა ეკრანზე მორგება */
+    nav ul {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+}

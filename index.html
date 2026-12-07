@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- HTML5 დოკუმენტის ტიპი -->
+
+<html lang="ka">
+<!-- ვებგვერდის ენა -->
+
+<head>
+    <!-- ქართული სიმბოლოების სწორად გამოსახვა -->
+    <meta charset="UTF-8">
+
+    <!-- ვებგვერდის სხვადასხვა ეკრანზე მორგება -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- გარე CSS ფაილის დაკავშირება -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ვებგვერდის სათაური -->
+    <title>შესვლა | PROJECT 9</title>
+</head>
+
+<body>
+
+    <!-- ვებგვერდის ზედა ნაწილი -->
+    <header>
+
+        <!-- საიტის ლოგო -->
+        <h1>LOGO</h1>
+
+        <!-- ნავიგაციის მენიუ -->
+        <nav>
+            <ul>
+                <li><a href="index.html">მთავარი</a></li>
+                <li><a href="index.html">მენიუ</a></li>
+                <li><a href="index.html">ჩვენ შესახებ</a></li>
+                <li><a href="index.html">კონტაქტი</a></li>
+            </ul>
+        </nav>
+
+        <!-- შესვლის გვერდის ბმული -->
+        <a href="index.html" class="sign-in">შესვლა</a>
+
+    </header>
+
+    <!-- ვებგვერდის ძირითადი ნაწილი -->
+    <main>
+
+        <!-- ავტორიზაციის ფორმა POST მეთოდით -->
+        <form class="auth-form" method="post">
+
+            <!-- ფორმის სათაური -->
+            <h2>შესვლა</h2>
+
+            <!-- ელექტრონული ფოსტის შესაყვანი ველი -->
+            <label for="loginEmail">ელფოსტა</label>
+            <input id="loginEmail" name="email" type="email" placeholder="მაგ. username@mail.com" autocomplete="email" required>
+
+            <!-- პაროლის შესაყვანი ველი, მინიმუმ 8 სიმბოლო -->
+            <label for="loginPassword">პაროლი</label>
+            <input id="loginPassword" name="password" type="password" placeholder="შეიყვანე პაროლი" autocomplete="current-password" minlength="8" required>
+
+            <!-- მომხმარებლის დამახსოვრების მოსანიშნი ველი -->
+            <div class="checkbox-row">
+
+                <!-- მოსანიშნი ღილაკი -->
+                <input id="rememberMe" name="rememberMe" type="checkbox">
+
+                <!-- მოსანიშნი ღილაკის ტექსტი -->
+                <label for="rememberMe">დამიმახსოვრე</label>
+
+            </div>
+
+            <!-- ფორმის გასაგზავნი ღილაკი -->
+            <button type="submit">შესვლა</button>
+
+            <!-- რეგისტრაციის გვერდზე გადასასვლელი ბმული -->
+            <p>ანგარიში არ გაქვს? <a href="contact.html">რეგისტრაცია</a></p>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
